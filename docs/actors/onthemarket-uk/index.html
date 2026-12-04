@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OnTheMarket Scraper &amp; API - UK Property Data | EVP Labs</title>
+<meta name="description" content="OnTheMarket scraper and API to export UK property listings with prices, bedrooms, locations, agents, photos, property details, and listing URLs.">
+<link rel="canonical" href="https://intius.github.io/evp-labs-data-extractors/actors/onthemarket-uk/">
+<link rel="stylesheet" href="https://intius.github.io/evp-labs-data-extractors/assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="https://intius.github.io/evp-labs-data-extractors/">EVP Labs Data Extractors</a><nav><a href="https://intius.github.io/evp-labs-data-extractors/#actors">Actors</a><a href="https://intius.github.io/evp-labs-data-extractors/examples/">Examples</a><a href="https://intius.github.io/evp-labs-data-extractors/mcp/">MCP</a><a href="https://apify.com/evpp">Apify profile</a><a href="https://github.com/intius/evp-labs-data-extractors">GitHub</a></nav></header>
+<main>
+<article>
+<p><a href="https://intius.github.io/evp-labs-data-extractors/">Back to all extractors</a></p>
+<h1>OnTheMarket Scraper - UK Property Listings</h1>
+<p class="lead">Extract OnTheMarket UK property listings as clean JSON: prices, bedrooms, locations, agents, photos, property details, timestamps, and listing URLs.</p>
+<p><a class="button" href="https://apify.com/evpp/onthemarket-uk">Run on Apify</a> <a class="button secondary" href="https://github.com/intius/evp-onthemarket-uk-scraper">Open developer kit</a></p>
+<h2>Who uses this</h2><p>UK estate agents, property investors, PropTech analytics, mortgage lead-gen.</p>
+<h2>Quick input</h2><pre><code>{
+  &quot;mode&quot;: &quot;for-sale&quot;,
+  &quot;location&quot;: &quot;london&quot;,
+  &quot;fetchDetails&quot;: true,
+  &quot;maxItems&quot;: 10
+}</code></pre>
+<h2>Integration options</h2>
+<ul>
+<li><a href="https://apify.com/evpp/onthemarket-uk/api/python">Python API quick start</a></li>
+<li><a href="https://apify.com/evpp/onthemarket-uk/api/javascript">JavaScript API quick start</a></li>
+<li><a href="https://apify.com/evpp/onthemarket-uk/mcp">MCP instructions for AI agents</a></li>
+<li><a href="https://apify.com/evpp/onthemarket-uk/api/openapi">OpenAPI schema</a></li>
+<li><a href="https://mcp.apify.com/?tools=evpp/onthemarket-uk">Direct hosted MCP tool URL</a></li>
+</ul>
+<h2>Ready-made examples</h2><ul><li><a href="https://apify.com/evpp/onthemarket-uk/examples/onthemarket-uk-lead-generation">OnTheMarket Lead Generation Export</a></li><li><a href="https://apify.com/evpp/onthemarket-uk/examples/onthemarket-uk-market-scan">OnTheMarket Market Scan</a></li></ul>
+<h2>Explore sample rows</h2><p>This crawlable table shows a small sanitized static sample. Run the live Actor for fresh complete data.</p><div class="tablewrap"><table><thead><tr><th>id</th><th>title</th><th>url</th><th>listingType</th><th>price</th><th>priceCurrency</th></tr></thead><tbody><tr><td>20863002</td><td>Station Road, Edgware 2 bed apartment for sale - £111,875</td><td><a href="https://www.onthemarket.com/details/20863002/">source</a></td><td>for-sale</td><td>111875</td><td>GBP</td></tr>
+<tr><td>20660156</td><td>Reid Close, Hayes UB3 1 bed flat for sale - £210,000</td><td><a href="https://www.onthemarket.com/details/20660156/">source</a></td><td>for-sale</td><td>210000</td><td>GBP</td></tr>
+<tr><td>20864183</td><td>Corfton Road, London, W5 1 bed flat for sale - £320,000</td><td><a href="https://www.onthemarket.com/details/20864183/">source</a></td><td>for-sale</td><td>320000</td><td>GBP</td></tr>
+<tr><td>20051631</td><td>Calley Down Crescent, New Addington... 3 bed semi-detached house for sale - £...</td><td><a href="https://www.onthemarket.com/details/20051631/">source</a></td><td>for-sale</td><td>400000</td><td>GBP</td></tr>
+<tr><td>20869322</td><td>Heathway, Dagenham, RM10 2 bed apartment for sale - £300,000</td><td><a href="https://www.onthemarket.com/details/20869322/">source</a></td><td>for-sale</td><td>300000</td><td>GBP</td></tr></tbody></table></div><h2>Sample record JSON</h2><pre><code>{
+  &quot;id&quot;: &quot;20863002&quot;,
+  &quot;title&quot;: &quot;Station Road, Edgware 2 bed apartment for sale - £111,875&quot;,
+  &quot;url&quot;: &quot;https://www.onthemarket.com/details/20863002/&quot;,
+  &quot;listingType&quot;: &quot;for-sale&quot;,
+  &quot;price&quot;: 111875,
+  &quot;priceCurrency&quot;: &quot;GBP&quot;,
+  &quot;priceLabel&quot;: &quot;£111,875&quot;,
+  &quot;priceQualifier&quot;: &quot;Shared ownership&quot;
+}</code></pre>
+</article>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "OnTheMarket Scraper - UK Property Listings",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "Web",
+  "url": "https://apify.com/evpp/onthemarket-uk",
+  "description": "OnTheMarket scraper and API to export UK property listings with prices, bedrooms, locations, agents, photos, property details, and listing URLs.",
+  "author": {
+    "@type": "Organization",
+    "name": "EVP Labs"
+  }
+}</script>
+</main>
+<footer><p>Maintained by EVP Labs. Documentation links point to the canonical Apify Actor pages and open source integration kits. <a href="https://intius.github.io/evp-labs-data-extractors/privacy/">Privacy policy</a></p></footer>
+</body>
+</html>

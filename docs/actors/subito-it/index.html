@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Subito.it Scraper &amp; API - Italy Classifieds Data | EVP Labs</title>
+<meta name="description" content="Subito.it scraper and API to export Italian classifieds with prices, locations, photos, vehicle and property attributes, seller details, and listing URLs.">
+<link rel="canonical" href="https://intius.github.io/evp-labs-data-extractors/actors/subito-it/">
+<link rel="stylesheet" href="https://intius.github.io/evp-labs-data-extractors/assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="https://intius.github.io/evp-labs-data-extractors/">EVP Labs Data Extractors</a><nav><a href="https://intius.github.io/evp-labs-data-extractors/#actors">Actors</a><a href="https://intius.github.io/evp-labs-data-extractors/examples/">Examples</a><a href="https://intius.github.io/evp-labs-data-extractors/mcp/">MCP</a><a href="https://apify.com/evpp">Apify profile</a><a href="https://github.com/intius/evp-labs-data-extractors">GitHub</a></nav></header>
+<main>
+<article>
+<p><a href="https://intius.github.io/evp-labs-data-extractors/">Back to all extractors</a></p>
+<h1>Subito.it Scraper - Italian Classifieds &amp; Marketplace Data</h1>
+<p class="lead">Extract Subito.it classifieds as clean JSON: prices, locations, photos, vehicle and property attributes, seller details, timestamps, and listing URLs.</p>
+<p><a class="button" href="https://apify.com/evpp/subito-it">Run on Apify</a> <a class="button secondary" href="https://github.com/intius/evp-subito-it-scraper">Open developer kit</a></p>
+<h2>Who uses this</h2><p>Italian car dealers, real-estate agencies, resellers, price monitors.</p>
+<h2>Quick input</h2><pre><code>{
+  &quot;searchQuery&quot;: &quot;iphone&quot;,
+  &quot;category&quot;: &quot;&quot;,
+  &quot;region&quot;: &quot;&quot;,
+  &quot;sort&quot;: &quot;&quot;,
+  &quot;maxItems&quot;: 10
+}</code></pre>
+<h2>Integration options</h2>
+<ul>
+<li><a href="https://apify.com/evpp/subito-it/api/python">Python API quick start</a></li>
+<li><a href="https://apify.com/evpp/subito-it/api/javascript">JavaScript API quick start</a></li>
+<li><a href="https://apify.com/evpp/subito-it/mcp">MCP instructions for AI agents</a></li>
+<li><a href="https://apify.com/evpp/subito-it/api/openapi">OpenAPI schema</a></li>
+<li><a href="https://mcp.apify.com/?tools=evpp/subito-it">Direct hosted MCP tool URL</a></li>
+</ul>
+<h2>Ready-made examples</h2><ul><li><a href="https://apify.com/evpp/subito-it/examples/subito-used-car-market-scan">Subito Used Car Market Scan</a></li><li><a href="https://apify.com/evpp/subito-it/examples/subito-lombardy-property-radar">Subito Lombardy Property Radar</a></li><li><a href="https://apify.com/evpp/subito-it/examples/subito-iphone-price-watch">Subito iPhone Price Watch</a></li></ul>
+<h2>Explore sample rows</h2><p>This crawlable table shows a small sanitized static sample. Run the live Actor for fresh complete data.</p><div class="tablewrap"><table><thead><tr><th>id</th><th>title</th><th>url</th><th>price</th><th>priceCurrency</th><th>priceLabel</th></tr></thead><tbody><tr><td>670751227</td><td>Iphone usato</td><td><a href="https://www.subito.it/telefonia/iphone-usato-varese-670751227.htm">source</a></td><td>600</td><td>EUR</td><td>600 €</td></tr>
+<tr><td>670745227</td><td>Iphone 14</td><td><a href="https://www.subito.it/telefonia/iphone-14-vicenza-670745227.htm">source</a></td><td>350</td><td>EUR</td><td>350 €</td></tr>
+<tr><td>670739960</td><td>Iphone 13</td><td><a href="https://www.subito.it/telefonia/iphone-13-napoli-670739960.htm">source</a></td><td>250</td><td>EUR</td><td>250 €</td></tr>
+<tr><td>623738988</td><td>iphone 6splus</td><td><a href="https://www.subito.it/telefonia/iphone-6splus-udine-623738988.htm">source</a></td><td>50</td><td>EUR</td><td>50 €</td></tr>
+<tr><td>670743037</td><td>iphone 13</td><td><a href="https://www.subito.it/telefonia/iphone-13-bergamo-670743037.htm">source</a></td><td>300</td><td>EUR</td><td>300 €</td></tr></tbody></table></div><h2>Sample record JSON</h2><pre><code>{
+  &quot;id&quot;: &quot;670751227&quot;,
+  &quot;title&quot;: &quot;Iphone usato&quot;,
+  &quot;url&quot;: &quot;https://www.subito.it/telefonia/iphone-usato-varese-670751227.htm&quot;,
+  &quot;price&quot;: 600,
+  &quot;priceCurrency&quot;: &quot;EUR&quot;,
+  &quot;priceLabel&quot;: &quot;600 €&quot;,
+  &quot;category&quot;: &quot;Telefonia&quot;,
+  &quot;categorySlug&quot;: &quot;telefonia&quot;
+}</code></pre>
+</article>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Subito.it Scraper - Italian Classifieds & Marketplace Data",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "Web",
+  "url": "https://apify.com/evpp/subito-it",
+  "description": "Subito.it scraper and API to export Italian classifieds with prices, locations, photos, vehicle and property attributes, seller details, and listing URLs.",
+  "author": {
+    "@type": "Organization",
+    "name": "EVP Labs"
+  }
+}</script>
+</main>
+<footer><p>Maintained by EVP Labs. Documentation links point to the canonical Apify Actor pages and open source integration kits. <a href="https://intius.github.io/evp-labs-data-extractors/privacy/">Privacy policy</a></p></footer>
+</body>
+</html>

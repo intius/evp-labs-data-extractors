@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Property24 Scraper &amp; API - South Africa Property | EVP Labs</title>
+<meta name="description" content="Property24 scraper and API to export South African property listings with prices, bedrooms, locations, agents, photos, property details, and listing URLs.">
+<link rel="canonical" href="https://intius.github.io/evp-labs-data-extractors/actors/property24-za/">
+<link rel="stylesheet" href="https://intius.github.io/evp-labs-data-extractors/assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="https://intius.github.io/evp-labs-data-extractors/">EVP Labs Data Extractors</a><nav><a href="https://intius.github.io/evp-labs-data-extractors/#actors">Actors</a><a href="https://intius.github.io/evp-labs-data-extractors/examples/">Examples</a><a href="https://intius.github.io/evp-labs-data-extractors/mcp/">MCP</a><a href="https://apify.com/evpp">Apify profile</a><a href="https://github.com/intius/evp-labs-data-extractors">GitHub</a></nav></header>
+<main>
+<article>
+<p><a href="https://intius.github.io/evp-labs-data-extractors/">Back to all extractors</a></p>
+<h1>Property24 Scraper - South Africa Real Estate Data</h1>
+<p class="lead">Extract Property24 South Africa listings as clean JSON: prices, bedrooms, locations, agents, photos, property details, timestamps, and listing URLs.</p>
+<p><a class="button" href="https://apify.com/evpp/property24-za">Run on Apify</a> <a class="button secondary" href="https://github.com/intius/evp-property24-za-scraper">Open developer kit</a></p>
+<h2>Who uses this</h2><p>South African estate agencies, investors, relocation services, PropTech.</p>
+<h2>Quick input</h2><pre><code>{
+  &quot;mode&quot;: &quot;for-sale&quot;,
+  &quot;location&quot;: &quot;cape-town/western-cape/432&quot;,
+  &quot;maxItems&quot;: 10
+}</code></pre>
+<h2>Integration options</h2>
+<ul>
+<li><a href="https://apify.com/evpp/property24-za/api/python">Python API quick start</a></li>
+<li><a href="https://apify.com/evpp/property24-za/api/javascript">JavaScript API quick start</a></li>
+<li><a href="https://apify.com/evpp/property24-za/mcp">MCP instructions for AI agents</a></li>
+<li><a href="https://apify.com/evpp/property24-za/api/openapi">OpenAPI schema</a></li>
+<li><a href="https://mcp.apify.com/?tools=evpp/property24-za">Direct hosted MCP tool URL</a></li>
+</ul>
+<h2>Ready-made examples</h2><ul><li><a href="https://apify.com/evpp/property24-za/examples/property24-za-lead-generation">Property24 South Africa Lead Generation Export</a></li><li><a href="https://apify.com/evpp/property24-za/examples/property24-za-market-scan">Property24 South Africa Market Scan</a></li></ul>
+<h2>Explore sample rows</h2><p>This crawlable table shows a small sanitized static sample. Run the live Actor for fresh complete data.</p><div class="tablewrap"><table><thead><tr><th>id</th><th>title</th><th>url</th><th>priceLabel</th><th>suburb</th><th>bedrooms</th></tr></thead><tbody><tr><td>117539728</td><td>5 Bedroom House for sale in Constantia</td><td><a href="https://www.property24.com/for-sale/constantia/cape-town/western-cape/11742/117539728">source</a></td><td>POA</td><td>Constantia</td><td>5</td></tr>
+<tr><td>117322073</td><td>1 Bedroom Apartment / Flat for sale in Mouille Point</td><td><a href="https://www.property24.com/for-sale/mouille-point/cape-town/western-cape/11018/117322073">source</a></td><td>R 13 200 000</td><td>Mouille Point</td><td>1</td></tr>
+<tr><td>117557516</td><td>1 Bedroom Apartment / Flat for sale in Woodstock</td><td><a href="https://www.property24.com/for-sale/woodstock/cape-town/western-cape/10164/117557516">source</a></td><td>R 1 750 000</td><td>Woodstock</td><td>1</td></tr>
+<tr><td>117786259</td><td>1 Bedroom Apartment / Flat for sale in Gardens</td><td><a href="https://www.property24.com/for-sale/gardens/cape-town/western-cape/9145/117786259">source</a></td><td>R 3 850 000</td><td>Gardens</td><td>1</td></tr>
+<tr><td>116612247</td><td>4 Bedroom House for sale in Stonehurst Mountain Estate</td><td><a href="https://www.property24.com/for-sale/stonehurst-mountain-estate/cape-town/western-cape/12840/116612247">source</a></td><td>R 38 000 000</td><td>Stonehurst Mountain Estate</td><td>4</td></tr></tbody></table></div><h2>Sample record JSON</h2><pre><code>{
+  &quot;id&quot;: &quot;117539728&quot;,
+  &quot;title&quot;: &quot;5 Bedroom House for sale in Constantia&quot;,
+  &quot;url&quot;: &quot;https://www.property24.com/for-sale/constantia/cape-town/western-cape/11742/117539728&quot;,
+  &quot;priceLabel&quot;: &quot;POA&quot;,
+  &quot;suburb&quot;: &quot;Constantia&quot;,
+  &quot;bedrooms&quot;: 5,
+  &quot;bathrooms&quot;: 5.5,
+  &quot;parking&quot;: 5
+}</code></pre>
+</article>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Property24 Scraper - South Africa Real Estate Data",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "Web",
+  "url": "https://apify.com/evpp/property24-za",
+  "description": "Property24 scraper and API to export South African property listings with prices, bedrooms, locations, agents, photos, property details, and listing URLs.",
+  "author": {
+    "@type": "Organization",
+    "name": "EVP Labs"
+  }
+}</script>
+</main>
+<footer><p>Maintained by EVP Labs. Documentation links point to the canonical Apify Actor pages and open source integration kits. <a href="https://intius.github.io/evp-labs-data-extractors/privacy/">Privacy policy</a></p></footer>
+</body>
+</html>

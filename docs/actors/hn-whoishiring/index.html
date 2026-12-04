@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HN Who is Hiring Scraper &amp; API - Startup Jobs | EVP Labs</title>
+<meta name="description" content="Hacker News Who is Hiring scraper and API to export startup and tech job posts with company, role, location, remote status, and contact details.">
+<link rel="canonical" href="https://intius.github.io/evp-labs-data-extractors/actors/hn-whoishiring/">
+<link rel="stylesheet" href="https://intius.github.io/evp-labs-data-extractors/assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="https://intius.github.io/evp-labs-data-extractors/">EVP Labs Data Extractors</a><nav><a href="https://intius.github.io/evp-labs-data-extractors/#actors">Actors</a><a href="https://intius.github.io/evp-labs-data-extractors/examples/">Examples</a><a href="https://intius.github.io/evp-labs-data-extractors/mcp/">MCP</a><a href="https://apify.com/evpp">Apify profile</a><a href="https://github.com/intius/evp-labs-data-extractors">GitHub</a></nav></header>
+<main>
+<article>
+<p><a href="https://intius.github.io/evp-labs-data-extractors/">Back to all extractors</a></p>
+<h1>Hacker News Who is Hiring Scraper</h1>
+<p class="lead">Extract Hacker News Who is Hiring posts as clean JSON: company, role, location, remote status, technologies, contact details, and source links.</p>
+<p><a class="button" href="https://apify.com/evpp/hn-whoishiring">Run on Apify</a> <a class="button secondary" href="https://github.com/intius/evp-hn-whoishiring-scraper">Open developer kit</a></p>
+<h2>Who uses this</h2><p>Tech recruiters, job seekers, HR analytics, AI job agents.</p>
+<h2>Quick input</h2><pre><code>{
+  &quot;threadId&quot;: &quot;&quot;,
+  &quot;remoteOnly&quot;: false,
+  &quot;searchTerm&quot;: &quot;&quot;,
+  &quot;maxItems&quot;: 10
+}</code></pre>
+<h2>Integration options</h2>
+<ul>
+<li><a href="https://apify.com/evpp/hn-whoishiring/api/python">Python API quick start</a></li>
+<li><a href="https://apify.com/evpp/hn-whoishiring/api/javascript">JavaScript API quick start</a></li>
+<li><a href="https://apify.com/evpp/hn-whoishiring/mcp">MCP instructions for AI agents</a></li>
+<li><a href="https://apify.com/evpp/hn-whoishiring/api/openapi">OpenAPI schema</a></li>
+<li><a href="https://mcp.apify.com/?tools=evpp/hn-whoishiring">Direct hosted MCP tool URL</a></li>
+</ul>
+<h2>Ready-made examples</h2><ul><li><a href="https://apify.com/evpp/hn-whoishiring/examples/hn-react-developer-job-scan">HN React Developer Job Scan</a></li><li><a href="https://apify.com/evpp/hn-whoishiring/examples/hn-ai-engineer-job-radar">HN AI Engineer Job Radar</a></li><li><a href="https://apify.com/evpp/hn-whoishiring/examples/hn-remote-startup-jobs">HN Remote Startup Jobs</a></li></ul>
+<h2>Explore sample rows</h2><p>This crawlable table shows a small sanitized static sample. Run the live Actor for fresh complete data.</p><div class="tablewrap"><table><thead><tr><th>commentId</th><th>threadId</th><th>threadTitle</th><th>author</th><th>postedAt</th><th>company</th></tr></thead><tbody><tr><td>50338732</td><td>50338728</td><td>Ask HN: Who is hiring? (November 2026)</td><td>AdriaanvRossum</td><td>2026-11-02T16:01:43.000Z</td><td>Simple Analytics</td></tr>
+<tr><td>50338736</td><td>50338728</td><td>Ask HN: Who is hiring? (November 2026)</td><td>benchaupt</td><td>2026-11-02T16:01:53.000Z</td><td>Synteq</td></tr>
+<tr><td>50338809</td><td>50338728</td><td>Ask HN: Who is hiring? (November 2026)</td><td>Dean52x52</td><td>2026-11-02T16:05:23.000Z</td><td>UPDATE (Nov 13): We&#39;re no longer taking applications for these roles. Thanks...</td></tr>
+<tr><td>50338830</td><td>50338728</td><td>Ask HN: Who is hiring? (November 2026)</td><td>offscript</td><td>2026-11-02T16:06:41.000Z</td><td>We The Flywheel</td></tr>
+<tr><td>50338907</td><td>50338728</td><td>Ask HN: Who is hiring? (November 2026)</td><td>james_impliu</td><td>2026-11-02T16:09:48.000Z</td><td>PostHog</td></tr></tbody></table></div><h2>Sample record JSON</h2><pre><code>{
+  &quot;commentId&quot;: 50338732,
+  &quot;threadId&quot;: 50338728,
+  &quot;threadTitle&quot;: &quot;Ask HN: Who is hiring? (November 2026)&quot;,
+  &quot;author&quot;: &quot;AdriaanvRossum&quot;,
+  &quot;postedAt&quot;: &quot;2026-11-02T16:01:43.000Z&quot;,
+  &quot;company&quot;: &quot;Simple Analytics&quot;,
+  &quot;title&quot;: &quot;DevOps Engineer&quot;,
+  &quot;location&quot;: &quot;REMOTE (worldwide, any timezone)&quot;
+}</code></pre>
+</article>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Hacker News Who is Hiring Scraper",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "Web",
+  "url": "https://apify.com/evpp/hn-whoishiring",
+  "description": "Hacker News Who is Hiring scraper and API to export startup and tech job posts with company, role, location, remote status, and contact details.",
+  "author": {
+    "@type": "Organization",
+    "name": "EVP Labs"
+  }
+}</script>
+</main>
+<footer><p>Maintained by EVP Labs. Documentation links point to the canonical Apify Actor pages and open source integration kits. <a href="https://intius.github.io/evp-labs-data-extractors/privacy/">Privacy policy</a></p></footer>
+</body>
+</html>

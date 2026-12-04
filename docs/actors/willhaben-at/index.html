@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Willhaben Scraper &amp; API - Austria Classifieds Data | EVP Labs</title>
+<meta name="description" content="Willhaben.at scraper and API to export Austrian classifieds and real estate with prices, locations, photos, attributes, seller details, and listing URLs.">
+<link rel="canonical" href="https://intius.github.io/evp-labs-data-extractors/actors/willhaben-at/">
+<link rel="stylesheet" href="https://intius.github.io/evp-labs-data-extractors/assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="https://intius.github.io/evp-labs-data-extractors/">EVP Labs Data Extractors</a><nav><a href="https://intius.github.io/evp-labs-data-extractors/#actors">Actors</a><a href="https://intius.github.io/evp-labs-data-extractors/examples/">Examples</a><a href="https://intius.github.io/evp-labs-data-extractors/mcp/">MCP</a><a href="https://apify.com/evpp">Apify profile</a><a href="https://github.com/intius/evp-labs-data-extractors">GitHub</a></nav></header>
+<main>
+<article>
+<p><a href="https://intius.github.io/evp-labs-data-extractors/">Back to all extractors</a></p>
+<h1>Willhaben.at Scraper - Austrian Marketplace Data</h1>
+<p class="lead">Extract Willhaben.at listings as clean JSON: prices, locations, photos, property and marketplace attributes, seller details, timestamps, and listing URLs.</p>
+<p><a class="button" href="https://apify.com/evpp/willhaben-at">Run on Apify</a> <a class="button secondary" href="https://github.com/intius/evp-willhaben-at-scraper">Open developer kit</a></p>
+<h2>Who uses this</h2><p>Austrian real-estate agencies, car dealers, regional lead-gen, price monitors.</p>
+<h2>Quick input</h2><pre><code>{
+  &quot;section&quot;: &quot;immobilien&quot;,
+  &quot;region&quot;: &quot;&quot;,
+  &quot;maxItems&quot;: 10,
+  &quot;proxyConfiguration&quot;: {
+    &quot;useApifyProxy&quot;: true
+  }
+}</code></pre>
+<h2>Integration options</h2>
+<ul>
+<li><a href="https://apify.com/evpp/willhaben-at/api/python">Python API quick start</a></li>
+<li><a href="https://apify.com/evpp/willhaben-at/api/javascript">JavaScript API quick start</a></li>
+<li><a href="https://apify.com/evpp/willhaben-at/mcp">MCP instructions for AI agents</a></li>
+<li><a href="https://apify.com/evpp/willhaben-at/api/openapi">OpenAPI schema</a></li>
+<li><a href="https://mcp.apify.com/?tools=evpp/willhaben-at">Direct hosted MCP tool URL</a></li>
+</ul>
+<h2>Ready-made examples</h2><ul><li><a href="https://apify.com/evpp/willhaben-at/examples/willhaben-at-monitoring-radar">Willhaben.at Monitoring Radar</a></li><li><a href="https://apify.com/evpp/willhaben-at/examples/willhaben-at-lead-generation">Willhaben.at Lead Generation Export</a></li><li><a href="https://apify.com/evpp/willhaben-at/examples/willhaben-at-market-scan">Willhaben.at Market Scan</a></li></ul>
+<h2>Explore sample rows</h2><p>This crawlable table shows a small sanitized static sample. Run the live Actor for fresh complete data.</p><div class="tablewrap"><table><thead><tr><th>id</th><th>title</th><th>url</th><th>price</th><th>priceCurrency</th><th>priceLabel</th></tr></thead><tbody><tr><td>1696146702</td><td>60m²-WOHNUNG im Süden von LINZ</td><td><a href="https://www.willhaben.at/iad/immobilien/d/mietwohnungen/oberoesterreich/linz/60m-wohnung-im-sueden-von-linz-1696146702/">source</a></td><td>847.6</td><td>EUR</td><td>€ 847,60</td></tr>
+<tr><td>1721054795</td><td>Großzügige Neubauwohnung I Balkon in Innenhofruhelage I Nähe Alte Donau I ide...</td><td><a href="https://www.willhaben.at/iad/immobilien/d/mietwohnungen/wien/wien-1210-floridsdorf/grosszuegige-neubauwohnung-i-balkon-in-innenhofruhelage-i-naehe-alte-donau-i-ideale-infrastruktur-i-schnellbahn-u-bahn-1721054795/">source</a></td><td>890</td><td>EUR</td><td>€ 890</td></tr>
+<tr><td>1477611598</td><td>Mietwohnung Matzingthalstraße 20-22</td><td><a href="https://www.willhaben.at/iad/immobilien/d/mietwohnungen/oberoesterreich/gmunden/mietwohnung-matzingthalstrasse-20-22-1477611598/">source</a></td><td>912.53</td><td>EUR</td><td>€ 912,53</td></tr>
+<tr><td>1655075600</td><td>Geschäftslokal/Büro Johannesstraße 1-1</td><td><a href="https://www.willhaben.at/iad/immobilien/d/mietwohnungen/oberoesterreich/grieskirchen/geschaeftslokal-buero-johannesstrasse-1-1-1655075600/">source</a></td><td>2644.31</td><td>EUR</td><td>€ 2.644,31</td></tr>
+<tr><td>1994519364</td><td>Schöne geförderte 3-Zimmer-Wohnung mit Tiefgaragenparkplatz und Loggia in Gal...</td><td><a href="https://www.willhaben.at/iad/immobilien/d/mietwohnungen/oberoesterreich/grieskirchen/schoene-gefoerderte-3-zimmer-wohnung-mit-tiefgaragenparkplatz-und-loggia-in-gallspach-erstbezug-1994519364/">source</a></td><td>991.86</td><td>EUR</td><td>€ 991,86</td></tr></tbody></table></div><h2>Sample record JSON</h2><pre><code>{
+  &quot;id&quot;: &quot;1696146702&quot;,
+  &quot;title&quot;: &quot;60m²-WOHNUNG im Süden von LINZ&quot;,
+  &quot;url&quot;: &quot;https://www.willhaben.at/iad/immobilien/d/mietwohnungen/oberoesterreich/linz/60m-wohnung-im-sueden-von-linz-1696146702/&quot;,
+  &quot;price&quot;: 847.6,
+  &quot;priceCurrency&quot;: &quot;EUR&quot;,
+  &quot;priceLabel&quot;: &quot;€ 847,60&quot;,
+  &quot;section&quot;: &quot;immobilien&quot;,
+  &quot;city&quot;: &quot;Linz&quot;
+}</code></pre>
+</article>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Willhaben.at Scraper - Austrian Marketplace Data",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "Web",
+  "url": "https://apify.com/evpp/willhaben-at",
+  "description": "Willhaben.at scraper and API to export Austrian classifieds and real estate with prices, locations, photos, attributes, seller details, and listing URLs.",
+  "author": {
+    "@type": "Organization",
+    "name": "EVP Labs"
+  }
+}</script>
+</main>
+<footer><p>Maintained by EVP Labs. Documentation links point to the canonical Apify Actor pages and open source integration kits. <a href="https://intius.github.io/evp-labs-data-extractors/privacy/">Privacy policy</a></p></footer>
+</body>
+</html>

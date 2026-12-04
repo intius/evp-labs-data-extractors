@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>France Company Search API - SIRENE Scraper | EVP Labs</title>
+<meta name="description" content="French companies scraper and API to export SIRENE business records with SIREN, SIRET, officers, addresses, activity codes, status, and company metadata.">
+<link rel="canonical" href="https://intius.github.io/evp-labs-data-extractors/actors/fr-entreprises/">
+<link rel="stylesheet" href="https://intius.github.io/evp-labs-data-extractors/assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="https://intius.github.io/evp-labs-data-extractors/">EVP Labs Data Extractors</a><nav><a href="https://intius.github.io/evp-labs-data-extractors/#actors">Actors</a><a href="https://intius.github.io/evp-labs-data-extractors/examples/">Examples</a><a href="https://intius.github.io/evp-labs-data-extractors/mcp/">MCP</a><a href="https://apify.com/evpp">Apify profile</a><a href="https://github.com/intius/evp-labs-data-extractors">GitHub</a></nav></header>
+<main>
+<article>
+<p><a href="https://intius.github.io/evp-labs-data-extractors/">Back to all extractors</a></p>
+<h1>French Companies Scraper - SIRENE Business Data API</h1>
+<p class="lead">Extract French company records as clean JSON: SIREN, SIRET, names, officers, addresses, APE activity codes, legal forms, status, and registration metadata.</p>
+<p><a class="button" href="https://apify.com/evpp/fr-entreprises">Run on Apify</a> <a class="button secondary" href="https://github.com/intius/evp-fr-entreprises-scraper">Open developer kit</a></p>
+<h2>Who uses this</h2><p>B2B lead-gen agencies targeting France, sales teams, compliance/KYB vendors, investors sourcing French SMBs.</p>
+<h2>Quick input</h2><pre><code>{
+  &quot;query&quot;: &quot;boulangerie&quot;,
+  &quot;etatAdministratif&quot;: &quot;any&quot;,
+  &quot;includeDirigeants&quot;: true,
+  &quot;maxItems&quot;: 10
+}</code></pre>
+<h2>Integration options</h2>
+<ul>
+<li><a href="https://apify.com/evpp/fr-entreprises/api/python">Python API quick start</a></li>
+<li><a href="https://apify.com/evpp/fr-entreprises/api/javascript">JavaScript API quick start</a></li>
+<li><a href="https://apify.com/evpp/fr-entreprises/mcp">MCP instructions for AI agents</a></li>
+<li><a href="https://apify.com/evpp/fr-entreprises/api/openapi">OpenAPI schema</a></li>
+<li><a href="https://mcp.apify.com/?tools=evpp/fr-entreprises">Direct hosted MCP tool URL</a></li>
+</ul>
+<h2>Ready-made examples</h2><ul><li><a href="https://apify.com/evpp/fr-entreprises/examples/fr-entreprises-monitoring-radar">French companies Monitoring Radar</a></li><li><a href="https://apify.com/evpp/fr-entreprises/examples/fr-entreprises-lead-generation">French companies Lead Generation Export</a></li><li><a href="https://apify.com/evpp/fr-entreprises/examples/fr-entreprises-market-scan">French companies Market Scan</a></li></ul>
+<h2>Explore sample rows</h2><p>This crawlable table shows a small sanitized static sample. Run the live Actor for fresh complete data.</p><div class="tablewrap"><table><thead><tr><th>siren</th><th>nomComplet</th><th>nomRaisonSociale</th><th>etatAdministratif</th><th>natureJuridique</th><th>categorieEntreprise</th></tr></thead><tbody><tr><td>503300360</td><td>BOULANGERIE DE LA FONTAINE</td><td>BOULANGERIE DE LA FONTAINE</td><td>A</td><td>5710</td><td>PME</td></tr>
+<tr><td>941444580</td><td>FM BOULANGERIE (MB BOULANGERIE)</td><td>FM BOULANGERIE</td><td>A</td><td>5710</td><td></td></tr>
+<tr><td>638502963</td><td>BOULANGERIE NEUHAUSER</td><td>BOULANGERIE NEUHAUSER</td><td>A</td><td>5599</td><td>GE</td></tr>
+<tr><td>478455793</td><td>BOULANGERIES BG (B B G)</td><td>BOULANGERIES BG</td><td>A</td><td>5710</td><td>GE</td></tr>
+<tr><td>944593151</td><td>BOULANGERIE COLMAR (BOULANGERIE COLMAR)</td><td>BOULANGERIE COLMAR</td><td>A</td><td>5710</td><td></td></tr></tbody></table></div><h2>Sample record JSON</h2><pre><code>{
+  &quot;siren&quot;: &quot;503300360&quot;,
+  &quot;nomComplet&quot;: &quot;BOULANGERIE DE LA FONTAINE&quot;,
+  &quot;nomRaisonSociale&quot;: &quot;BOULANGERIE DE LA FONTAINE&quot;,
+  &quot;etatAdministratif&quot;: &quot;A&quot;,
+  &quot;natureJuridique&quot;: &quot;5710&quot;,
+  &quot;categorieEntreprise&quot;: &quot;PME&quot;,
+  &quot;dateCreation&quot;: &quot;2008-03-01&quot;,
+  &quot;activitePrincipale&quot;: &quot;10.71C&quot;
+}</code></pre>
+</article>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "French Companies Scraper - SIRENE Business Data API",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "Web",
+  "url": "https://apify.com/evpp/fr-entreprises",
+  "description": "French companies scraper and API to export SIRENE business records with SIREN, SIRET, officers, addresses, activity codes, status, and company metadata.",
+  "author": {
+    "@type": "Organization",
+    "name": "EVP Labs"
+  }
+}</script>
+</main>
+<footer><p>Maintained by EVP Labs. Documentation links point to the canonical Apify Actor pages and open source integration kits. <a href="https://intius.github.io/evp-labs-data-extractors/privacy/">Privacy policy</a></p></footer>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blocket Scraper &amp; API - Sweden Classifieds Data | EVP Labs</title>
+<meta name="description" content="Blocket.se scraper and API to export Swedish classifieds with prices, locations, photos, vehicle attributes, seller details, and listing URLs.">
+<link rel="canonical" href="https://intius.github.io/evp-labs-data-extractors/actors/blocket-se/">
+<link rel="stylesheet" href="https://intius.github.io/evp-labs-data-extractors/assets/style.css">
+</head>
+<body>
+<header><a class="brand" href="https://intius.github.io/evp-labs-data-extractors/">EVP Labs Data Extractors</a><nav><a href="https://intius.github.io/evp-labs-data-extractors/#actors">Actors</a><a href="https://intius.github.io/evp-labs-data-extractors/examples/">Examples</a><a href="https://intius.github.io/evp-labs-data-extractors/mcp/">MCP</a><a href="https://apify.com/evpp">Apify profile</a><a href="https://github.com/intius/evp-labs-data-extractors">GitHub</a></nav></header>
+<main>
+<article>
+<p><a href="https://intius.github.io/evp-labs-data-extractors/">Back to all extractors</a></p>
+<h1>Blocket.se Scraper - Swedish Classifieds Data</h1>
+<p class="lead">Extract Blocket.se classifieds as clean JSON: prices, locations, photos, vehicle and marketplace attributes, seller details, timestamps, and listing URLs.</p>
+<p><a class="button" href="https://apify.com/evpp/blocket-se">Run on Apify</a> <a class="button secondary" href="https://github.com/intius/evp-blocket-se-scraper">Open developer kit</a></p>
+<h2>Who uses this</h2><p>Swedish car dealers, marketplace resellers, price monitors, lead-gen.</p>
+<h2>Quick input</h2><pre><code>{
+  &quot;category&quot;: &quot;bilar&quot;,
+  &quot;searchQuery&quot;: &quot;&quot;,
+  &quot;region&quot;: &quot;&quot;,
+  &quot;minPrice&quot;: 0,
+  &quot;maxPrice&quot;: 0,
+  &quot;sort&quot;: &quot;PUBLISHED_DESC&quot;,
+  &quot;maxItems&quot;: 10
+}</code></pre>
+<h2>Integration options</h2>
+<ul>
+<li><a href="https://apify.com/evpp/blocket-se/api/python">Python API quick start</a></li>
+<li><a href="https://apify.com/evpp/blocket-se/api/javascript">JavaScript API quick start</a></li>
+<li><a href="https://apify.com/evpp/blocket-se/mcp">MCP instructions for AI agents</a></li>
+<li><a href="https://apify.com/evpp/blocket-se/api/openapi">OpenAPI schema</a></li>
+<li><a href="https://mcp.apify.com/?tools=evpp/blocket-se">Direct hosted MCP tool URL</a></li>
+</ul>
+<h2>Ready-made examples</h2><ul><li><a href="https://apify.com/evpp/blocket-se/examples/blocket-se-lead-generation">Blocket.se Lead Generation Export</a></li><li><a href="https://apify.com/evpp/blocket-se/examples/blocket-se-market-scan">Blocket.se Market Scan</a></li></ul>
+<h2>Explore sample rows</h2><p>This crawlable table shows a small sanitized static sample. Run the live Actor for fresh complete data.</p><div class="tablewrap"><table><thead><tr><th>id</th><th>title</th><th>url</th><th>price</th><th>priceCurrency</th><th>category</th></tr></thead><tbody><tr><td>28297416</td><td>Skoda Octavia</td><td><a href="https://www.blocket.se/mobility/item/28297416">source</a></td><td>199900</td><td>SEK</td><td>Bilar</td></tr>
+<tr><td>26418402</td><td>Volvo V60</td><td><a href="https://www.blocket.se/mobility/item/26418402">source</a></td><td>409500</td><td>SEK</td><td>Bilar</td></tr>
+<tr><td>28297611</td><td>Toyota RAV4</td><td><a href="https://www.blocket.se/mobility/item/28297611">source</a></td><td>278800</td><td>SEK</td><td>Bilar</td></tr>
+<tr><td>26683941</td><td>Volvo V60</td><td><a href="https://www.blocket.se/mobility/item/26683941">source</a></td><td>394500</td><td>SEK</td><td>Bilar</td></tr>
+<tr><td>28751910</td><td>Audi A6 allroad</td><td><a href="https://www.blocket.se/mobility/item/28751910">source</a></td><td>309900</td><td>SEK</td><td>Bilar</td></tr></tbody></table></div><h2>Sample record JSON</h2><pre><code>{
+  &quot;id&quot;: 28297416,
+  &quot;title&quot;: &quot;Skoda Octavia&quot;,
+  &quot;url&quot;: &quot;https://www.blocket.se/mobility/item/28297416&quot;,
+  &quot;price&quot;: 199900,
+  &quot;priceCurrency&quot;: &quot;SEK&quot;,
+  &quot;category&quot;: &quot;Bilar&quot;,
+  &quot;categoryPath&quot;: &quot;Blocket Mobility &gt; Bilar&quot;,
+  &quot;location&quot;: &quot;Uppsala&quot;
+}</code></pre>
+</article>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Blocket.se Scraper - Swedish Classifieds Data",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "Web",
+  "url": "https://apify.com/evpp/blocket-se",
+  "description": "Blocket.se scraper and API to export Swedish classifieds with prices, locations, photos, vehicle attributes, seller details, and listing URLs.",
+  "author": {
+    "@type": "Organization",
+    "name": "EVP Labs"
+  }
+}</script>
+</main>
+<footer><p>Maintained by EVP Labs. Documentation links point to the canonical Apify Actor pages and open source integration kits. <a href="https://intius.github.io/evp-labs-data-extractors/privacy/">Privacy policy</a></p></footer>
+</body>
+</html>

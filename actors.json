@@ -674,5 +674,299 @@
     "repository": "https://github.com/intius/evp-uk-public-tenders-scraper",
     "documentation": "https://intius.github.io/evp-labs-data-extractors/actors/uk-public-tenders/",
     "mcpUrl": "https://mcp.apify.com/?tools=evpp/uk-public-tenders"
+  },
+  {
+    "slug": "subito-it",
+    "name": "Subito.it Italy Classifieds Scraper",
+    "storeUrl": "https://apify.com/evpp/subito-it",
+    "storePages": {
+      "overview": "https://apify.com/evpp/subito-it",
+      "api": "https://apify.com/evpp/subito-it/api",
+      "cli": "https://apify.com/evpp/subito-it/api/cli",
+      "javascript": "https://apify.com/evpp/subito-it/api/javascript",
+      "mcp": "https://apify.com/evpp/subito-it/api/mcp",
+      "openapi": "https://apify.com/evpp/subito-it/api/openapi",
+      "python": "https://apify.com/evpp/subito-it/api/python"
+    },
+    "taskPages": [
+      {
+        "title": "Subito Used Car Market Scan",
+        "url": "https://apify.com/evpp/subito-it/examples/subito-used-car-market-scan"
+      },
+      {
+        "title": "Subito Lombardy Property Radar",
+        "url": "https://apify.com/evpp/subito-it/examples/subito-lombardy-property-radar"
+      },
+      {
+        "title": "Subito iPhone Price Watch",
+        "url": "https://apify.com/evpp/subito-it/examples/subito-iphone-price-watch"
+      }
+    ],
+    "repository": "https://github.com/intius/evp-subito-it-scraper",
+    "documentation": "https://intius.github.io/evp-labs-data-extractors/actors/subito-it/",
+    "mcpUrl": "https://mcp.apify.com/?tools=evpp/subito-it"
+  },
+  {
+    "slug": "hn-whoishiring",
+    "name": "Hacker News Who Is Hiring Scraper",
+    "storeUrl": "https://apify.com/evpp/hn-whoishiring",
+    "storePages": {
+      "overview": "https://apify.com/evpp/hn-whoishiring",
+      "api": "https://apify.com/evpp/hn-whoishiring/api",
+      "cli": "https://apify.com/evpp/hn-whoishiring/api/cli",
+      "javascript": "https://apify.com/evpp/hn-whoishiring/api/javascript",
+      "mcp": "https://apify.com/evpp/hn-whoishiring/api/mcp",
+      "openapi": "https://apify.com/evpp/hn-whoishiring/api/openapi",
+      "python": "https://apify.com/evpp/hn-whoishiring/api/python"
+    },
+    "taskPages": [
+      {
+        "title": "HN React Developer Job Scan",
+        "url": "https://apify.com/evpp/hn-whoishiring/examples/hn-react-developer-job-scan"
+      },
+      {
+        "title": "HN AI Engineer Job Radar",
+        "url": "https://apify.com/evpp/hn-whoishiring/examples/hn-ai-engineer-job-radar"
+      },
+      {
+        "title": "HN Remote Startup Jobs",
+        "url": "https://apify.com/evpp/hn-whoishiring/examples/hn-remote-startup-jobs"
+      }
+    ],
+    "repository": "https://github.com/intius/evp-hn-whoishiring-scraper",
+    "documentation": "https://intius.github.io/evp-labs-data-extractors/actors/hn-whoishiring/",
+    "mcpUrl": "https://mcp.apify.com/?tools=evpp/hn-whoishiring"
+  },
+  {
+    "slug": "otodom-pl",
+    "name": "Otodom Poland Real Estate Scraper",
+    "storeUrl": "https://apify.com/evpp/otodom-pl",
+    "storePages": {
+      "overview": "https://apify.com/evpp/otodom-pl",
+      "api": "https://apify.com/evpp/otodom-pl/api",
+      "cli": "https://apify.com/evpp/otodom-pl/api/cli",
+      "javascript": "https://apify.com/evpp/otodom-pl/api/javascript",
+      "mcp": "https://apify.com/evpp/otodom-pl/api/mcp",
+      "openapi": "https://apify.com/evpp/otodom-pl/api/openapi",
+      "python": "https://apify.com/evpp/otodom-pl/api/python"
+    },
+    "taskPages": [
+      {
+        "title": "Otodom.pl Monitoring Radar",
+        "url": "https://apify.com/evpp/otodom-pl/examples/otodom-pl-monitoring-radar"
+      },
+      {
+        "title": "Otodom.pl Lead Generation Export",
+        "url": "https://apify.com/evpp/otodom-pl/examples/otodom-pl-lead-generation"
+      },
+      {
+        "title": "Otodom.pl Market Scan",
+        "url": "https://apify.com/evpp/otodom-pl/examples/otodom-pl-market-scan"
+      }
+    ],
+    "repository": "https://github.com/intius/evp-otodom-pl-scraper",
+    "documentation": "https://intius.github.io/evp-labs-data-extractors/actors/otodom-pl/",
+    "mcpUrl": "https://mcp.apify.com/?tools=evpp/otodom-pl"
+  },
+  {
+    "slug": "willhaben-at",
+    "name": "Willhaben Austria Classifieds Scraper",
+    "storeUrl": "https://apify.com/evpp/willhaben-at",
+    "storePages": {
+      "overview": "https://apify.com/evpp/willhaben-at",
+      "api": "https://apify.com/evpp/willhaben-at/api",
+      "cli": "https://apify.com/evpp/willhaben-at/api/cli",
+      "javascript": "https://apify.com/evpp/willhaben-at/api/javascript",
+      "mcp": "https://apify.com/evpp/willhaben-at/api/mcp",
+      "openapi": "https://apify.com/evpp/willhaben-at/api/openapi",
+      "python": "https://apify.com/evpp/willhaben-at/api/python"
+    },
+    "taskPages": [
+      {
+        "title": "Willhaben.at Monitoring Radar",
+        "url": "https://apify.com/evpp/willhaben-at/examples/willhaben-at-monitoring-radar"
+      },
+      {
+        "title": "Willhaben.at Lead Generation Export",
+        "url": "https://apify.com/evpp/willhaben-at/examples/willhaben-at-lead-generation"
+      },
+      {
+        "title": "Willhaben.at Market Scan",
+        "url": "https://apify.com/evpp/willhaben-at/examples/willhaben-at-market-scan"
+      }
+    ],
+    "repository": "https://github.com/intius/evp-willhaben-at-scraper",
+    "documentation": "https://intius.github.io/evp-labs-data-extractors/actors/willhaben-at/",
+    "mcpUrl": "https://mcp.apify.com/?tools=evpp/willhaben-at"
+  },
+  {
+    "slug": "fr-entreprises",
+    "name": "French Company Registry Scraper (SIRENE)",
+    "storeUrl": "https://apify.com/evpp/fr-entreprises",
+    "storePages": {
+      "overview": "https://apify.com/evpp/fr-entreprises",
+      "api": "https://apify.com/evpp/fr-entreprises/api",
+      "cli": "https://apify.com/evpp/fr-entreprises/api/cli",
+      "javascript": "https://apify.com/evpp/fr-entreprises/api/javascript",
+      "mcp": "https://apify.com/evpp/fr-entreprises/api/mcp",
+      "openapi": "https://apify.com/evpp/fr-entreprises/api/openapi",
+      "python": "https://apify.com/evpp/fr-entreprises/api/python"
+    },
+    "taskPages": [
+      {
+        "title": "French companies Monitoring Radar",
+        "url": "https://apify.com/evpp/fr-entreprises/examples/fr-entreprises-monitoring-radar"
+      },
+      {
+        "title": "French companies Lead Generation Export",
+        "url": "https://apify.com/evpp/fr-entreprises/examples/fr-entreprises-lead-generation"
+      },
+      {
+        "title": "French companies Market Scan",
+        "url": "https://apify.com/evpp/fr-entreprises/examples/fr-entreprises-market-scan"
+      }
+    ],
+    "repository": "https://github.com/intius/evp-fr-entreprises-scraper",
+    "documentation": "https://intius.github.io/evp-labs-data-extractors/actors/fr-entreprises/",
+    "mcpUrl": "https://mcp.apify.com/?tools=evpp/fr-entreprises"
+  },
+  {
+    "slug": "npi-registry",
+    "name": "NPI Registry Healthcare Providers Scraper",
+    "storeUrl": "https://apify.com/evpp/npi-registry",
+    "storePages": {
+      "overview": "https://apify.com/evpp/npi-registry",
+      "api": "https://apify.com/evpp/npi-registry/api",
+      "cli": "https://apify.com/evpp/npi-registry/api/cli",
+      "javascript": "https://apify.com/evpp/npi-registry/api/javascript",
+      "mcp": "https://apify.com/evpp/npi-registry/api/mcp",
+      "openapi": "https://apify.com/evpp/npi-registry/api/openapi",
+      "python": "https://apify.com/evpp/npi-registry/api/python"
+    },
+    "taskPages": [
+      {
+        "title": "the NPI Registry Monitoring Radar",
+        "url": "https://apify.com/evpp/npi-registry/examples/npi-registry-monitoring-radar"
+      },
+      {
+        "title": "the NPI Registry Lead Generation Export",
+        "url": "https://apify.com/evpp/npi-registry/examples/npi-registry-lead-generation"
+      },
+      {
+        "title": "the NPI Registry Market Scan",
+        "url": "https://apify.com/evpp/npi-registry/examples/npi-registry-market-scan"
+      }
+    ],
+    "repository": "https://github.com/intius/evp-npi-registry-scraper",
+    "documentation": "https://intius.github.io/evp-labs-data-extractors/actors/npi-registry/",
+    "mcpUrl": "https://mcp.apify.com/?tools=evpp/npi-registry"
+  },
+  {
+    "slug": "onthemarket-uk",
+    "name": "OnTheMarket UK Property Scraper",
+    "storeUrl": "https://apify.com/evpp/onthemarket-uk",
+    "storePages": {
+      "overview": "https://apify.com/evpp/onthemarket-uk",
+      "api": "https://apify.com/evpp/onthemarket-uk/api",
+      "cli": "https://apify.com/evpp/onthemarket-uk/api/cli",
+      "javascript": "https://apify.com/evpp/onthemarket-uk/api/javascript",
+      "mcp": "https://apify.com/evpp/onthemarket-uk/api/mcp",
+      "openapi": "https://apify.com/evpp/onthemarket-uk/api/openapi",
+      "python": "https://apify.com/evpp/onthemarket-uk/api/python"
+    },
+    "taskPages": [
+      {
+        "title": "OnTheMarket Lead Generation Export",
+        "url": "https://apify.com/evpp/onthemarket-uk/examples/onthemarket-uk-lead-generation"
+      },
+      {
+        "title": "OnTheMarket Market Scan",
+        "url": "https://apify.com/evpp/onthemarket-uk/examples/onthemarket-uk-market-scan"
+      }
+    ],
+    "repository": "https://github.com/intius/evp-onthemarket-uk-scraper",
+    "documentation": "https://intius.github.io/evp-labs-data-extractors/actors/onthemarket-uk/",
+    "mcpUrl": "https://mcp.apify.com/?tools=evpp/onthemarket-uk"
+  },
+  {
+    "slug": "arbeitnow-jobs",
+    "name": "Arbeitnow Jobs Scraper",
+    "storeUrl": "https://apify.com/evpp/arbeitnow-jobs",
+    "storePages": {
+      "overview": "https://apify.com/evpp/arbeitnow-jobs",
+      "api": "https://apify.com/evpp/arbeitnow-jobs/api",
+      "cli": "https://apify.com/evpp/arbeitnow-jobs/api/cli",
+      "javascript": "https://apify.com/evpp/arbeitnow-jobs/api/javascript",
+      "mcp": "https://apify.com/evpp/arbeitnow-jobs/api/mcp",
+      "openapi": "https://apify.com/evpp/arbeitnow-jobs/api/openapi",
+      "python": "https://apify.com/evpp/arbeitnow-jobs/api/python"
+    },
+    "taskPages": [
+      {
+        "title": "Arbeitnow jobs Lead Generation Export",
+        "url": "https://apify.com/evpp/arbeitnow-jobs/examples/arbeitnow-jobs-lead-generation"
+      },
+      {
+        "title": "Arbeitnow jobs Market Scan",
+        "url": "https://apify.com/evpp/arbeitnow-jobs/examples/arbeitnow-jobs-market-scan"
+      }
+    ],
+    "repository": "https://github.com/intius/evp-arbeitnow-jobs-scraper",
+    "documentation": "https://intius.github.io/evp-labs-data-extractors/actors/arbeitnow-jobs/",
+    "mcpUrl": "https://mcp.apify.com/?tools=evpp/arbeitnow-jobs"
+  },
+  {
+    "slug": "blocket-se",
+    "name": "Blocket Sweden Classifieds Scraper",
+    "storeUrl": "https://apify.com/evpp/blocket-se",
+    "storePages": {
+      "overview": "https://apify.com/evpp/blocket-se",
+      "api": "https://apify.com/evpp/blocket-se/api",
+      "cli": "https://apify.com/evpp/blocket-se/api/cli",
+      "javascript": "https://apify.com/evpp/blocket-se/api/javascript",
+      "mcp": "https://apify.com/evpp/blocket-se/api/mcp",
+      "openapi": "https://apify.com/evpp/blocket-se/api/openapi",
+      "python": "https://apify.com/evpp/blocket-se/api/python"
+    },
+    "taskPages": [
+      {
+        "title": "Blocket.se Lead Generation Export",
+        "url": "https://apify.com/evpp/blocket-se/examples/blocket-se-lead-generation"
+      },
+      {
+        "title": "Blocket.se Market Scan",
+        "url": "https://apify.com/evpp/blocket-se/examples/blocket-se-market-scan"
+      }
+    ],
+    "repository": "https://github.com/intius/evp-blocket-se-scraper",
+    "documentation": "https://intius.github.io/evp-labs-data-extractors/actors/blocket-se/",
+    "mcpUrl": "https://mcp.apify.com/?tools=evpp/blocket-se"
+  },
+  {
+    "slug": "property24-za",
+    "name": "Property24 South Africa Scraper",
+    "storeUrl": "https://apify.com/evpp/property24-za",
+    "storePages": {
+      "overview": "https://apify.com/evpp/property24-za",
+      "api": "https://apify.com/evpp/property24-za/api",
+      "cli": "https://apify.com/evpp/property24-za/api/cli",
+      "javascript": "https://apify.com/evpp/property24-za/api/javascript",
+      "mcp": "https://apify.com/evpp/property24-za/api/mcp",
+      "openapi": "https://apify.com/evpp/property24-za/api/openapi",
+      "python": "https://apify.com/evpp/property24-za/api/python"
+    },
+    "taskPages": [
+      {
+        "title": "Property24 South Africa Lead Generation Export",
+        "url": "https://apify.com/evpp/property24-za/examples/property24-za-lead-generation"
+      },
+      {
+        "title": "Property24 South Africa Market Scan",
+        "url": "https://apify.com/evpp/property24-za/examples/property24-za-market-scan"
+      }
+    ],
+    "repository": "https://github.com/intius/evp-property24-za-scraper",
+    "documentation": "https://intius.github.io/evp-labs-data-extractors/actors/property24-za/",
+    "mcpUrl": "https://mcp.apify.com/?tools=evpp/property24-za"
   }
 ]
