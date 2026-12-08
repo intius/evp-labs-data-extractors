@@ -4,6 +4,8 @@ Open source quick-start kits for the published Apify scrapers maintained by EVP 
 
 The searchable documentation site is available at [intius.github.io/evp-labs-data-extractors](https://intius.github.io/evp-labs-data-extractors/). It includes per-Actor quick inputs, ready-made task links, integration options, and sample records.
 
+The [Jira test management app watchlist](https://intius.github.io/evp-labs-data-extractors/jira-test-management/) compares public install counts, reviews, and versions across dated snapshots. Download the CSV or load the history in Google Sheets.
+
 ## Live Apify Actors
 
 | Actor | Apify Actor | Developer kit | What it extracts |

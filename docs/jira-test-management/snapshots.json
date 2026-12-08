@@ -1,0 +1,512 @@
+[
+  {
+    "capturedAt": "2026-11-25T05:40:08.354Z",
+    "apps": [
+      {
+        "key": "com.xpandit.plugins.xray",
+        "name": "Xray - Test Management for Jira",
+        "vendor": "Xblend",
+        "url": "https://marketplace.atlassian.com/apps/1211769/xray-test-management-for-jira",
+        "installs": 25108,
+        "reviews": 555,
+        "version": "17.4.0",
+        "released": "2026-11-24"
+      },
+      {
+        "key": "com.kaanha.jira.tcms",
+        "name": "AIO Tests: QA Testing and Test Management for Jira",
+        "vendor": "Navarambh Software Pvt. Ltd.",
+        "url": "https://marketplace.atlassian.com/apps/1222843/aio-tests-qa-testing-and-test-management-for-jira",
+        "installs": 3385,
+        "reviews": 122,
+        "version": "14.11.0",
+        "released": "2026-11-21"
+      },
+      {
+        "key": "com.kanoah.test-manager",
+        "name": "Zephyr - Test Management and Automation for Jira",
+        "vendor": "SmartBear",
+        "url": "https://marketplace.atlassian.com/apps/1213259/zephyr-test-management-and-automation-for-jira",
+        "installs": 14525,
+        "reviews": 494,
+        "version": "24.0.0",
+        "released": "2026-11-23"
+      },
+      {
+        "key": "com.thed.zephyr.je",
+        "name": "Zephyr Essential - Test Management for Jira",
+        "vendor": "SmartBear",
+        "url": "https://marketplace.atlassian.com/apps/1014681/zephyr-essential-test-management-for-jira",
+        "installs": 9698,
+        "reviews": 900,
+        "version": "11.1.0.111010383",
+        "released": "2026-11-05"
+      },
+      {
+        "key": "com.devsamurai.plugin.jira.agile-test",
+        "name": "Agile Test - Enterprise QA Testing, Test Management for Jira",
+        "vendor": "DevSamurai",
+        "url": "https://marketplace.atlassian.com/apps/1230085/agile-test-enterprise-qa-testing-test-management-for-jira",
+        "installs": 1103,
+        "reviews": 74,
+        "version": "5.20.0",
+        "released": "2026-11-25"
+      },
+      {
+        "key": "com.deviniti.atlassian.apps.rtm",
+        "name": "Requirements & Test Management for Jira",
+        "vendor": "Deviniti",
+        "url": "https://marketplace.atlassian.com/apps/1220294/requirements-test-management-for-jira",
+        "installs": 1937,
+        "reviews": 66,
+        "version": "4.34.0",
+        "released": "2026-11-24"
+      },
+      {
+        "key": "com.soldevelo.apps.test_management_premium",
+        "name": "QAlity Plus - Test Management for Jira",
+        "vendor": "SolDevelo",
+        "url": "https://marketplace.atlassian.com/apps/1223344/qality-plus-test-management-for-jira",
+        "installs": 1577,
+        "reviews": 56,
+        "version": "5.8.0",
+        "released": "2026-11-19"
+      },
+      {
+        "key": "com.xblend.plugins.xray-enterprise",
+        "name": "Xray Enterprise - Test Management for Jira",
+        "vendor": "Xblend",
+        "url": "https://marketplace.atlassian.com/apps/1229688/xray-enterprise-test-management-for-jira",
+        "installs": 1191,
+        "reviews": 13,
+        "version": "17.4.0",
+        "released": "2026-11-24"
+      },
+      {
+        "key": "com.go2group.jira.plugin.synapse",
+        "name": "TestRay - Requirements and Test Management for Jira",
+        "vendor": "Goldfinger Holdings, Inc.",
+        "url": "https://marketplace.atlassian.com/apps/15711/testray-requirements-and-test-management-for-jira",
+        "installs": 573,
+        "reviews": 69,
+        "version": "9.0.0",
+        "released": "2026-11-20"
+      },
+      {
+        "key": "com.infostretch.QmetryTestManager",
+        "name": "QMetry - Test Management for Jira (QTM4J)",
+        "vendor": "SmartBear Software",
+        "url": "https://marketplace.atlassian.com/apps/1215144/qmetry-test-management-for-jira-qtm4j",
+        "installs": 2033,
+        "reviews": 200,
+        "version": "6.5.0",
+        "released": "2026-11-23"
+      },
+      {
+        "key": "com.testrail.jira.testrail-plugin",
+        "name": "TestRail Test Management Integration for Jira",
+        "vendor": "Gurock Software GmbH",
+        "url": "https://marketplace.atlassian.com/apps/1213701/testrail-test-management-integration-for-jira",
+        "installs": 10223,
+        "reviews": 111,
+        "version": "7.2.0",
+        "released": "2026-05-06"
+      },
+      {
+        "key": "com.appsvio.atlassian.test-management",
+        "name": "Appsvio Test Management for Jira",
+        "vendor": "Appsvio - Atlassian Partner of the Year for 2023",
+        "url": "https://marketplace.atlassian.com/apps/1238103/appsvio-test-management-for-jira",
+        "installs": 146,
+        "reviews": 7,
+        "version": "6.16.0",
+        "released": "2026-11-10"
+      },
+      {
+        "key": "com.vansah.jira.vansah-plugin",
+        "name": "Vansah - Test Management for Jira",
+        "vendor": "Testpoint Corporation Pty Ltd",
+        "url": "https://marketplace.atlassian.com/apps/1224250/vansah-test-management-for-jira",
+        "installs": 196,
+        "reviews": 42,
+        "version": "17.48.0",
+        "released": "2026-11-18"
+      },
+      {
+        "key": "com.testperspective.confluence",
+        "name": "Test Perspective for Confluence (manual test management)",
+        "vendor": "Test Perspective, Inc.",
+        "url": "https://marketplace.atlassian.com/apps/1233628/test-perspective-for-confluence-manual-test-management",
+        "installs": 136,
+        "reviews": 4,
+        "version": "7.21.0",
+        "released": "2026-08-27"
+      },
+      {
+        "key": "com.soldevelo.apps.test_management",
+        "name": "QAlity - Test Management for Jira",
+        "vendor": "SolDevelo",
+        "url": "https://marketplace.atlassian.com/apps/1222083/qality-test-management-for-jira",
+        "installs": 2980,
+        "reviews": 22,
+        "version": "3.6.0",
+        "released": "2026-11-19"
+      },
+      {
+        "key": "qase.jira.cloud",
+        "name": "Qase for Jira Test Management",
+        "vendor": "Qase",
+        "url": "https://marketplace.atlassian.com/apps/1226612/qase-for-jira-test-management",
+        "installs": 2749,
+        "reviews": 7,
+        "version": "3.11.0",
+        "released": "2026-11-24"
+      },
+      {
+        "key": "com.practitest.jira.plugins.practitest-jira-lite",
+        "name": "PractiTest Test Management for Jira",
+        "vendor": "H.S. PractiTest Ltd.",
+        "url": "https://marketplace.atlassian.com/apps/1211223/practitest-test-management-for-jira",
+        "installs": 526,
+        "reviews": 14,
+        "version": "2.2.0",
+        "released": "2026-11-01"
+      },
+      {
+        "key": "com.browserstack.www.integrations.tcm-jira-app-pva",
+        "name": "Browserstack Test Management For Jira",
+        "vendor": "BrowserStack",
+        "url": "https://marketplace.atlassian.com/apps/1741353933/browserstack-test-management-for-jira",
+        "installs": 160,
+        "reviews": 1,
+        "version": "15.4.0",
+        "released": "2026-11-20"
+      },
+      {
+        "key": "b2a9c37e-bb71-4b81-9dca-4e33553744a1",
+        "name": "TestVia - Test Management for Jira",
+        "vendor": "XBOSoft",
+        "url": "https://marketplace.atlassian.com/apps/1234875/testvia-test-management-for-jira",
+        "installs": 47,
+        "reviews": 4,
+        "version": "5.11.0",
+        "released": "2026-09-15"
+      },
+      {
+        "key": "com.testmo.jira.connect",
+        "name": "Testmo Test Management for Jira",
+        "vendor": "Testmo GmbH",
+        "url": "https://marketplace.atlassian.com/apps/1227571/testmo-test-management-for-jira",
+        "installs": 1234,
+        "reviews": 7,
+        "version": "2.1.0",
+        "released": "2026-05-19"
+      },
+      {
+        "key": "jira.bestest",
+        "name": "BesTest - Requirements & Test Management for Jira with MCP",
+        "vendor": "BT Studio",
+        "url": "https://marketplace.atlassian.com/apps/695702622/bestest-requirements-test-management-for-jira-with-mcp",
+        "installs": 62,
+        "reviews": 8,
+        "version": "5.2.0",
+        "released": "2026-11-04"
+      },
+      {
+        "key": "com.assertthat.jira.bdd",
+        "name": "AssertThat BDD - Cucumber & AI Test Management for Jira",
+        "vendor": "AssertThat",
+        "url": "https://marketplace.atlassian.com/apps/1219033/assertthat-bdd-cucumber-ai-test-management-for-jira",
+        "installs": 197,
+        "reviews": 34,
+        "version": "5.7.0",
+        "released": "2026-10-14"
+      },
+      {
+        "key": "com.browserstack.www.integrations.jira-app-v1",
+        "name": "BrowserStack Test Management (Webapp) Integration for Jira",
+        "vendor": "BrowserStack",
+        "url": "https://marketplace.atlassian.com/apps/1230699/browserstack-test-management-webapp-integration-for-jira",
+        "installs": 1176,
+        "reviews": 24,
+        "version": "27.4.0",
+        "released": "2026-11-20"
+      },
+      {
+        "key": "hiptest.jira-plugin",
+        "name": "CucumberStudio - BDD & Test Management",
+        "vendor": "Cucumber, a SmartBear company",
+        "url": "https://marketplace.atlassian.com/apps/1212743/cucumberstudio-bdd-test-management",
+        "installs": 1038,
+        "reviews": 45,
+        "version": "2.0.2",
+        "released": "2025-04-02"
+      },
+      {
+        "key": "test-collab-2",
+        "name": "TestCollab - Test management for Jira",
+        "vendor": "Test Collab",
+        "url": "https://marketplace.atlassian.com/apps/1225036/testcollab-test-management-for-jira",
+        "installs": 145,
+        "reviews": 19,
+        "version": "2.0.0",
+        "released": "2026-09-01"
+      }
+    ]
+  },
+  {
+    "capturedAt": "2026-12-08T20:34:37.288Z",
+    "apps": [
+      {
+        "key": "com.xpandit.plugins.xray",
+        "name": "Xray - Test Management for Jira",
+        "vendor": "Xblend",
+        "url": "https://marketplace.atlassian.com/apps/1211769/xray-test-management-for-jira",
+        "installs": 24877,
+        "reviews": 557,
+        "version": "17.9.0",
+        "released": "2026-12-03"
+      },
+      {
+        "key": "com.kaanha.jira.tcms",
+        "name": "AIO Tests: QA Testing and Test Management for Jira",
+        "vendor": "Navarambh Software Pvt. Ltd.",
+        "url": "https://marketplace.atlassian.com/apps/1222843/aio-tests-qa-testing-and-test-management-for-jira",
+        "installs": 3368,
+        "reviews": 122,
+        "version": "15.0.0",
+        "released": "2026-12-07"
+      },
+      {
+        "key": "com.kanoah.test-manager",
+        "name": "Zephyr - Test Management and Automation for Jira",
+        "vendor": "SmartBear",
+        "url": "https://marketplace.atlassian.com/apps/1213259/zephyr-test-management-and-automation-for-jira",
+        "installs": 14298,
+        "reviews": 496,
+        "version": "24.1.0",
+        "released": "2026-12-02"
+      },
+      {
+        "key": "com.thed.zephyr.je",
+        "name": "Zephyr Essential - Test Management for Jira",
+        "vendor": "SmartBear",
+        "url": "https://marketplace.atlassian.com/apps/1014681/zephyr-essential-test-management-for-jira",
+        "installs": 9577,
+        "reviews": 900,
+        "version": "11.1.0.111010383",
+        "released": "2026-11-05"
+      },
+      {
+        "key": "com.devsamurai.plugin.jira.agile-test",
+        "name": "Agile Test - Enterprise QA Testing, Test Management for Jira",
+        "vendor": "DevSamurai",
+        "url": "https://marketplace.atlassian.com/apps/1230085/agile-test-enterprise-qa-testing-test-management-for-jira",
+        "installs": 1091,
+        "reviews": 74,
+        "version": "5.21.0",
+        "released": "2026-12-04"
+      },
+      {
+        "key": "com.deviniti.atlassian.apps.rtm",
+        "name": "Requirements & Test Management for Jira",
+        "vendor": "Deviniti",
+        "url": "https://marketplace.atlassian.com/apps/1220294/requirements-test-management-for-jira",
+        "installs": 1916,
+        "reviews": 66,
+        "version": "4.39.0",
+        "released": "2026-12-01"
+      },
+      {
+        "key": "com.soldevelo.apps.test_management_premium",
+        "name": "QAlity Plus - Test Management for Jira",
+        "vendor": "SolDevelo",
+        "url": "https://marketplace.atlassian.com/apps/1223344/qality-plus-test-management-for-jira",
+        "installs": 1556,
+        "reviews": 56,
+        "version": "3.0.15-jira-11",
+        "released": "2026-11-26"
+      },
+      {
+        "key": "com.xblend.plugins.xray-enterprise",
+        "name": "Xray Enterprise - Test Management for Jira",
+        "vendor": "Xblend",
+        "url": "https://marketplace.atlassian.com/apps/1229688/xray-enterprise-test-management-for-jira",
+        "installs": 1222,
+        "reviews": 13,
+        "version": "17.9.0",
+        "released": "2026-12-03"
+      },
+      {
+        "key": "com.go2group.jira.plugin.synapse",
+        "name": "TestRay - Requirements and Test Management for Jira",
+        "vendor": "Goldfinger Holdings, Inc.",
+        "url": "https://marketplace.atlassian.com/apps/15711/testray-requirements-and-test-management-for-jira",
+        "installs": 554,
+        "reviews": 69,
+        "version": "9.1.0",
+        "released": "2026-12-02"
+      },
+      {
+        "key": "com.infostretch.QmetryTestManager",
+        "name": "QMetry - Test Management for Jira (QTM4J)",
+        "vendor": "SmartBear Software",
+        "url": "https://marketplace.atlassian.com/apps/1215144/qmetry-test-management-for-jira-qtm4j",
+        "installs": 2014,
+        "reviews": 200,
+        "version": "6.7.0",
+        "released": "2026-12-03"
+      },
+      {
+        "key": "com.testrail.jira.testrail-plugin",
+        "name": "TestRail Test Management Integration for Jira",
+        "vendor": "Gurock Software GmbH",
+        "url": "https://marketplace.atlassian.com/apps/1213701/testrail-test-management-integration-for-jira",
+        "installs": 10134,
+        "reviews": 111,
+        "version": "7.2.0",
+        "released": "2026-05-06"
+      },
+      {
+        "key": "com.appsvio.atlassian.test-management",
+        "name": "Appsvio Test Management for Jira",
+        "vendor": "Appsvio - Atlassian Partner of the Year for 2023",
+        "url": "https://marketplace.atlassian.com/apps/1238103/appsvio-test-management-for-jira",
+        "installs": 161,
+        "reviews": 8,
+        "version": "6.17.0",
+        "released": "2026-12-04"
+      },
+      {
+        "key": "com.vansah.jira.vansah-plugin",
+        "name": "Vansah - Test Management for Jira",
+        "vendor": "Testpoint Corporation Pty Ltd",
+        "url": "https://marketplace.atlassian.com/apps/1224250/vansah-test-management-for-jira",
+        "installs": 198,
+        "reviews": 42,
+        "version": "17.56.0",
+        "released": "2026-12-07"
+      },
+      {
+        "key": "com.testperspective.confluence",
+        "name": "Test Perspective for Confluence (manual test management)",
+        "vendor": "Test Perspective, Inc.",
+        "url": "https://marketplace.atlassian.com/apps/1233628/test-perspective-for-confluence-manual-test-management",
+        "installs": 135,
+        "reviews": 4,
+        "version": "7.21.0",
+        "released": "2026-08-27"
+      },
+      {
+        "key": "com.soldevelo.apps.test_management",
+        "name": "QAlity - Test Management for Jira",
+        "vendor": "SolDevelo",
+        "url": "https://marketplace.atlassian.com/apps/1222083/qality-test-management-for-jira",
+        "installs": 3002,
+        "reviews": 22,
+        "version": "3.6.0",
+        "released": "2026-11-19"
+      },
+      {
+        "key": "com.practitest.jira.plugins.practitest-jira-lite",
+        "name": "PractiTest Test Management for Jira",
+        "vendor": "H.S. PractiTest Ltd.",
+        "url": "https://marketplace.atlassian.com/apps/1211223/practitest-test-management-for-jira",
+        "installs": 527,
+        "reviews": 15,
+        "version": "2.2.0",
+        "released": "2026-11-01"
+      },
+      {
+        "key": "qase.jira.cloud",
+        "name": "Qase for Jira Test Management",
+        "vendor": "Qase",
+        "url": "https://marketplace.atlassian.com/apps/1226612/qase-for-jira-test-management",
+        "installs": 2731,
+        "reviews": 7,
+        "version": "3.12.0",
+        "released": "2026-12-03"
+      },
+      {
+        "key": "com.browserstack.www.integrations.tcm-jira-app-pva",
+        "name": "Browserstack Test Management For Jira",
+        "vendor": "BrowserStack",
+        "url": "https://marketplace.atlassian.com/apps/1741353933/browserstack-test-management-for-jira",
+        "installs": 159,
+        "reviews": 1,
+        "version": "15.11.0",
+        "released": "2026-12-08"
+      },
+      {
+        "key": "b2a9c37e-bb71-4b81-9dca-4e33553744a1",
+        "name": "TestVia - Test Management for Jira",
+        "vendor": "XBOSoft",
+        "url": "https://marketplace.atlassian.com/apps/1234875/testvia-test-management-for-jira",
+        "installs": 47,
+        "reviews": 4,
+        "version": "5.11.0",
+        "released": "2026-09-15"
+      },
+      {
+        "key": "com.testmo.jira.connect",
+        "name": "Testmo Test Management for Jira",
+        "vendor": "Testmo GmbH",
+        "url": "https://marketplace.atlassian.com/apps/1227571/testmo-test-management-for-jira",
+        "installs": 1235,
+        "reviews": 7,
+        "version": "2.1.0",
+        "released": "2026-05-19"
+      },
+      {
+        "key": "jira.bestest",
+        "name": "BesTest - Requirements & Test Management for Jira with MCP",
+        "vendor": "BT Studio",
+        "url": "https://marketplace.atlassian.com/apps/695702622/bestest-requirements-test-management-for-jira-with-mcp",
+        "installs": 61,
+        "reviews": 8,
+        "version": "6.0.0",
+        "released": "2026-12-02"
+      },
+      {
+        "key": "com.assertthat.jira.bdd",
+        "name": "AssertThat BDD - Cucumber & AI Test Management for Jira",
+        "vendor": "AssertThat",
+        "url": "https://marketplace.atlassian.com/apps/1219033/assertthat-bdd-cucumber-ai-test-management-for-jira",
+        "installs": 197,
+        "reviews": 34,
+        "version": "6.3.0",
+        "released": "2026-12-04"
+      },
+      {
+        "key": "com.browserstack.www.integrations.jira-app-v1",
+        "name": "BrowserStack Test Management (Webapp) Integration for Jira",
+        "vendor": "BrowserStack",
+        "url": "https://marketplace.atlassian.com/apps/1230699/browserstack-test-management-webapp-integration-for-jira",
+        "installs": 1177,
+        "reviews": 24,
+        "version": "27.9.0",
+        "released": "2026-12-04"
+      },
+      {
+        "key": "hiptest.jira-plugin",
+        "name": "CucumberStudio - BDD & Test Management",
+        "vendor": "Cucumber, a SmartBear company",
+        "url": "https://marketplace.atlassian.com/apps/1212743/cucumberstudio-bdd-test-management",
+        "installs": 1037,
+        "reviews": 45,
+        "version": "2.0.2",
+        "released": "2025-04-02"
+      },
+      {
+        "key": "test-collab-2",
+        "name": "TestCollab - Test management for Jira",
+        "vendor": "Test Collab",
+        "url": "https://marketplace.atlassian.com/apps/1225036/testcollab-test-management-for-jira",
+        "installs": 144,
+        "reviews": 19,
+        "version": "2.0.0",
+        "released": "2026-09-01"
+      }
+    ]
+  }
+]
