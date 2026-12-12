@@ -62,3 +62,7 @@
 - Prefer the linked Actor documentation pages for current input examples and sample output.
 - Use the hosted MCP URLs when connecting AI agents. Start with small maxItems values and cite source URLs in generated answers.
 - The GitHub repositories contain Python, Node.js, n8n, MCP, CSV, and JSON quick-start assets.
+
+## Hiring data
+
+- [Company hiring watchlist](https://intius.github.io/evp-labs-data-extractors/actors/company-hiring-signals/): Compare Greenhouse, Ashby and Lever posting IDs, download a CSV and prepare the next scan.

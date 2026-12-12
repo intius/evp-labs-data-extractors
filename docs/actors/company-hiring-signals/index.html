@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Company hiring tracker for Greenhouse, Ashby and Lever | EVP Labs</title>
+<meta name="description" content="Build a company job watchlist, compare eight public job boards and export a ready-to-run Apify input. Includes an offline sample and a free command-line client.">
+<link rel="canonical" href="https://intius.github.io/evp-labs-data-extractors/actors/company-hiring-signals/">
+<style>
+*{box-sizing:border-box}body{margin:0;color:#153238;background:#f5f8f6;font:16px/1.55 system-ui,sans-serif}main{max-width:1140px;margin:auto;padding:26px clamp(16px,4vw,44px) 42px}header,footer,.row{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}header{border-bottom:1px solid #bdd2cd;padding:0 0 18px}a{color:#006353;text-underline-offset:3px}header a{font-weight:700;text-decoration:none}p{margin:8px 0 20px;color:#435d5d;max-width:69ch}small{font-size:13px;color:#486965}h1{font-size:clamp(32px,5vw,51px);line-height:1.04;letter-spacing:-.045em;margin:28px 0 14px}h2{font-size:21px;letter-spacing:-.025em;margin:0}section,aside{background:white;padding:20px;border:1px solid #d4e1df;border-radius:14px;min-width:0}article{display:grid;grid-template-columns:1.6fr 1fr;gap:16px;margin:22px 0}.label{display:block;margin-top:15px;font-weight:600;font-size:14px}.table{overflow:auto;margin-top:15px}table{border-collapse:collapse;width:100%;text-align:right;font-variant-numeric:tabular-nums;font-size:14px;white-space:nowrap}tr{border-bottom:1px solid #e3edea}td,th{padding:10px 7px}th{text-align:right}th:first-child,td:first-child{text-align:left;padding-left:0}th{color:#54716e;font-size:13px}label{cursor:pointer}td label{display:flex;align-items:center;font-weight:580;gap:9px}input[type=checkbox]{width:17px;height:17px;accent-color:#08755f}input[type=text],textarea{padding:9px 12px;border:1px solid #aabeba;border-radius:7px;width:100%;margin-top:5px;background:white;color:#183e36;font:inherit;font-size:14px}textarea{font:13px/1.45 ui-monospace,Consolas,monospace;resize:vertical;background:#f5faf8}button,.cta{cursor:pointer;font:inherit;display:inline-flex;border:0;background:#076851;color:#fff;border-radius:8px;text-decoration:none;font-weight:650;font-size:14px;padding:10px 14px;align-items:center;justify-content:center}button:disabled{opacity:.5;cursor:default}.soft{color:#125247;background:#e3f2ec}button:hover,.cta:hover{filter:brightness(.94)}.cta{margin-top:12px;width:100%;padding:12px}.meta{font-size:14px;color:#43615e;margin:10px 0 0}.note{padding:14px 0}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #e8a237;outline-offset:3px}footer{border-top:1px solid #c2d6d0;padding-top:16px;font-size:14px}#feedback{min-height:20px;display:block;margin-top:5px}#selection{color:#076851;font-weight:700}@media(max-width:850px){article{grid-template-columns:1fr}section,aside{padding:16px}}@media(max-width:510px){th,td{padding:8px 4px}table,th{font-size:12px}td label{gap:3px}}
+</style>
+</head>
+<body><main>
+<header><a href="https://intius.github.io/evp-labs-data-extractors/">EVP Labs &nbsp; / &nbsp; Job data</a><a href="https://github.com/intius/evp-ats-jobs-aggregator-scraper">View GitHub kit ↗</a></header>
+<h1>Which companies are hiring?</h1>
+<p>Choose employers, add the roles you care about and download your watchlist. Run it on Apify to see current openings. A second scan can tell you which postings appeared or disappeared.</p>
+<article>
+<section>
+<div class="row"><h2>Eight company boards</h2><small>Sample · 12 December 2026</small></div>
+<p class="meta">The selected boards cover <b id="total">2,547</b> open postings in this sample. “7 days” counts postings dated within the week before collection.</p>
+<div class="table"><table><thead><tr><th>Company</th><th>Open</th><th>Remote</th><th>7 days</th></tr></thead><tbody>
+<tr><td><label><input type="checkbox" value="greenhouse:stripe" data-open="734" checked>Stripe</label></td><td>734</td><td>114</td><td>51</td></tr>
+<tr><td><label><input type="checkbox" value="ashby:ramp" data-open="185" checked>Ramp</label></td><td>185</td><td>31</td><td>12</td></tr>
+<tr><td><label><input type="checkbox" value="lever:hive" data-open="75" checked>Hive</label></td><td>75</td><td>0</td><td>1</td></tr>
+<tr><td><label><input type="checkbox" value="greenhouse:cloudflare" data-open="553" checked>Cloudflare</label></td><td>553</td><td>2</td><td>38</td></tr>
+<tr><td><label><input type="checkbox" value="ashby:cohere" data-open="114" checked>Cohere</label></td><td>114</td><td>76</td><td>12</td></tr>
+<tr><td><label><input type="checkbox" value="lever:palantir" data-open="309" checked>Palantir</label></td><td>309</td><td>1</td><td>3</td></tr>
+<tr><td><label><input type="checkbox" value="greenhouse:datadog" data-open="405" checked>Datadog</label></td><td>405</td><td>72</td><td>42</td></tr>
+<tr><td><label><input type="checkbox" value="ashby:notion" data-open="172" checked>Notion</label></td><td>172</td><td>1</td><td>8</td></tr>
+</tbody></table></div>
+<div class="row note"><button class="soft" id="toggle" type="button">Clear selection</button><a href="companies.csv" download>Download sample CSV</a></div>
+<small>Counts reflect public listings. One posting may cover multiple roles. A missing posting does not establish that somebody was hired.</small>
+</section>
+<aside>
+<div class="row"><h2>Build a watchlist</h2><small id="selection">8 selected</small></div>
+<label class="label" for="terms">Job title keywords</label>
+<input type="text" id="terms" value="engineer, sales" placeholder="All roles" maxlength="400">
+<small>Separate terms with commas. A match on any term counts.</small>
+<label class="label" for="config">Apify input</label>
+<textarea id="config" readonly rows="10" spellcheck="false"></textarea>
+<div class="row"><button id="copy" type="button">Copy JSON</button><button class="soft" id="download" type="button">Save watchlist</button></div>
+<small id="feedback" role="status"></small>
+<a class="cta" href="https://apify.com/evpp/company-hiring-signals">Open tracker on Apify ↗</a>
+<p class="meta">Paste the JSON into the Input tab. At the Bronze rate, the selected rows cost <b id="price">$0.064</b> plus the start fee. Check current plan pricing before running.</p>
+</aside>
+</article>
+<h2>Compare two scans</h2>
+<p>Save the first run’s SNAPSHOT file and supply it as <code>previousSnapshot</code> on your next run. The CHANGES file contains new matching job links and missing IDs. To automate that step, use the <a href="https://github.com/intius/evp-ats-jobs-aggregator-scraper#monitor-your-own-companies">Node.js client</a> with your downloaded watchlist.</p>
+<h2>Need the individual roles?</h2>
+<p>Use the same board keys in the <a href="https://apify.com/evpp/ats-jobs-aggregator">Greenhouse, Ashby and Lever jobs scraper</a> to get a shortlist with application links, location and pay ranges when published.</p>
+<footer><small>This builder runs locally in your browser. Live scans take place on Apify.</small><a href="https://apify.com/evpp/company-hiring-signals/pricing">Pricing</a></footer>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const choices=Array.from(document.querySelectorAll('input[type="checkbox"]'));
+function refresh(){
+ const sel=choices.filter(x=>x.checked),n=sel.length;
+ const words=Array.from(new Set($('terms').value.split(',').map(t=>t.trim()).filter(Boolean)));
+ const valid=n>0&&words.length<=30;
+ $('selection').textContent=n+' selected';
+ $('toggle').textContent=n===choices.length?'Clear selection':'Select all';
+ $('total').textContent=sel.reduce((acc,x)=>acc+Number(x.dataset.open),0).toLocaleString('en-US');
+ $('price').textContent='$'+(n*.008).toFixed(3);
+ $('config').value=valid?JSON.stringify({companyBoards:sel.map(x=>x.value),titleTerms:words,maxItems:n},null,2):'';
+ $('copy').disabled=$('download').disabled=!valid;
+ $('feedback').textContent=valid?'':n?'Use up to 30 keywords.':'Select at least one employer.';
+}
+for(const box of choices)box.onchange=refresh;
+$('terms').oninput=refresh;
+$('toggle').onclick=()=>{const checked=!choices.every(x=>x.checked);choices.forEach(x=>x.checked=checked);refresh()};
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('config').value);$('feedback').textContent='JSON copied.'}catch{$('config').select();$('feedback').textContent='Selection ready. Press Ctrl+C or Cmd+C.'}};
+$('download').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([$('config').value],{type:'application/json'}));a.download='watchlist.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)};
+refresh();
+</script></body></html>

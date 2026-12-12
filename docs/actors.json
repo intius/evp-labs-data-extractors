@@ -400,7 +400,7 @@
   },
   {
     "slug": "ats-jobs-aggregator",
-    "name": "Multi-ATS Tech Jobs Scraper - Greenhouse, Ashby & Lever",
+    "name": "Greenhouse, Ashby & Lever Jobs Scraper | ATS Jobs API",
     "storeUrl": "https://apify.com/evpp/ats-jobs-aggregator",
     "documentation": "https://intius.github.io/evp-labs-data-extractors/actors/ats-jobs-aggregator/",
     "repository": "https://github.com/intius/evp-ats-jobs-aggregator-scraper",
@@ -908,5 +908,21 @@
         "url": "https://apify.com/evpp/property24-za/examples/property24-za-market-scan"
       }
     ]
+  },
+  {
+    "slug": "company-hiring-signals",
+    "name": "Company Hiring Signals Tracker | Greenhouse, Ashby & Lever",
+    "storeUrl": "https://apify.com/evpp/company-hiring-signals",
+    "documentation": "https://intius.github.io/evp-labs-data-extractors/actors/company-hiring-signals/",
+    "repository": "https://github.com/intius/evp-ats-jobs-aggregator-scraper",
+    "mcpUrl": "https://mcp.apify.com/?tools=evpp/company-hiring-signals",
+    "apiPages": {
+      "cli": "https://apify.com/evpp/company-hiring-signals/api/cli",
+      "javascript": "https://apify.com/evpp/company-hiring-signals/api/javascript",
+      "mcp": "https://apify.com/evpp/company-hiring-signals/api/mcp",
+      "openapi": "https://apify.com/evpp/company-hiring-signals/api/openapi",
+      "python": "https://apify.com/evpp/company-hiring-signals/api/python"
+    },
+    "taskPages": []
   }
 ]
